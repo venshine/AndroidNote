@@ -2,3 +2,8 @@
 .private/
 .tmp/
 .DS_Store
+
+# AI 本地文档
+AGENTS.md
+CLAUDE.md
+ROADMAP.md
